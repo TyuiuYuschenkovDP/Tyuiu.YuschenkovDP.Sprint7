@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Project.V4/Project.V4.csproj" />
+  <Project Path="Project.V4.Lib/Project.V4.Lib.csproj" />
+  <Project Path="Project.V4.Test/Project.V4.Test.csproj" />
+</Solution>
